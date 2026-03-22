@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>♤요즘세금트렌드♤ - 현정세무회계</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <i class="fa-solid fa-coins"></i> 요즘세금트렌드
+            </div>
+            <nav>
+                <button id="theme-toggle" aria-label="다크 모드 전환">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1>세금이 쉬워지는 공간,<br><span>현정택스와 함께하세요</span></h1>
+            <p>최신 세무 트렌드부터 복잡한 절세 노하우까지 한눈에 확인하세요.</p>
+        </section>
+
+        <section class="filter-section">
+            <div class="category-filters" id="category-filters">
+                <button class="filter-btn active" data-filter="all">전체보기</button>
+                <button class="filter-btn" data-filter="tax-return">종합소득세</button>
+                <button class="filter-btn" data-filter="vat">부가가치세</button>
+                <button class="filter-btn" data-filter="year-end">연말정산</button>
+                <button class="filter-btn" data-filter="capital-gains">양도소득세</button>
+            </div>
+        </section>
+
+        <section class="blog-grid" id="blog-grid">
+            <!-- Blog posts will be generated here by JavaScript -->
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 요즘세금트렌드 (현정택스). All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
